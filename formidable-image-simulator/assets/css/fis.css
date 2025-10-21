@@ -1,0 +1,9 @@
+/* Basic responsive container for canvas and layers */
+.fis-canvas{ position: relative; display: block; max-width: 100%; }
+.fis-canvas img{ display:block; width:100%; height:auto; }
+.fis-canvas img.fis-layer-img{ position:absolute; top:0; left:0; }
+
+/* Admin styles */
+.fis-setting{ margin:8px 0; }
+.fis-setting label{ display:block; font-weight:600; margin-bottom:4px; }
+.fis-media-preview img{ border:1px solid #ddd; border-radius:2px; }
